@@ -1,0 +1,28 @@
+# Environment variables
+.env
+
+# k6 output files
+reports/*.html
+reports/*.json
+reports/*.csv
+
+# Node modules
+node_modules/
+dist/
+
+# Build and test artifacts
+target/
+TEST*.xml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,20 @@
+{
+  "name": "k6-performance-education",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:api:flight": "k6 run src/tests/http-tests/flight-search.test.js",
+    "test:api:flight:smoke": "k6 run --vus 1 --iterations 1 src/tests/http-tests/flight-search.test.js",
+    "test:hybrid:flight": "k6 run src/tests/hybrid-browser-tests/flight-hybrid.js",
+    "test:hybrid:flight:smoke": "k6 run --vus 1 --iterations 1 src/tests/hybrid-browser-tests/flight-hybrid.js"
+  },
+  "keywords": [],
+  "author": "Muhammet Erdur",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "k6-html-reporter": "^1.0.5"
+  }
+}

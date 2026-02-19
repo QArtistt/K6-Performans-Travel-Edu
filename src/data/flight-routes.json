@@ -1,0 +1,76 @@
+{
+  "popularRoutes": [
+    {
+      "origin": "IST",
+      "destination": "ESB",
+      "originDisplay": "Istanbul",
+      "destinationDisplay": "Ankara",
+      "originSlug": "istanbul",
+      "destinationSlug": "ankara",
+      "originIsCity": true,
+      "destinationIsCity": false
+    },
+    {
+      "origin": "SAW",
+      "destination": "ADB",
+      "originDisplay": "Istanbul (Sabiha Gokcen)",
+      "destinationDisplay": "Izmir",
+      "originSlug": "istanbul-sabiha-gokcen",
+      "destinationSlug": "izmir",
+      "originIsCity": false,
+      "destinationIsCity": true
+    },
+    {
+      "origin": "IST",
+      "destination": "AYT",
+      "originDisplay": "Istanbul",
+      "destinationDisplay": "Antalya",
+      "originSlug": "istanbul",
+      "destinationSlug": "antalya",
+      "originIsCity": true,
+      "destinationIsCity": false
+    },
+    {
+      "origin": "ADB",
+      "destination": "ESB",
+      "originDisplay": "Izmir",
+      "destinationDisplay": "Ankara",
+      "originSlug": "izmir",
+      "destinationSlug": "ankara",
+      "originIsCity": true,
+      "destinationIsCity": false
+    }
+  ],
+  "cities": [
+    {
+      "code": "IST",
+      "name": "Istanbul",
+      "searchTerm": "ist",
+      "regionType": 1
+    },
+    {
+      "code": "SAW",
+      "name": "Istanbul (Sabiha Gokcen)",
+      "searchTerm": "saw",
+      "regionType": 0
+    },
+    {
+      "code": "ESB",
+      "name": "Ankara",
+      "searchTerm": "ank",
+      "regionType": 0
+    },
+    {
+      "code": "ADB",
+      "name": "Izmir",
+      "searchTerm": "izm",
+      "regionType": 1
+    },
+    {
+      "code": "AYT",
+      "name": "Antalya",
+      "searchTerm": "ant",
+      "regionType": 0
+    }
+  ]
+}
